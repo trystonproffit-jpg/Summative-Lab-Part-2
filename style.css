@@ -1,0 +1,109 @@
+/* Editing the Body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: aquamarine;
+    color:black;
+    line-height: 1.6;
+}
+
+/* Editing the header */
+header{
+    text-align: center;
+    background-color:rgb(68, 190, 149);
+    color: white;
+    padding: 2rem 1rem;
+}
+
+header a{
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: white;
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Editing the about me section*/
+.about-me{
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px rgba(0,0,0,0.1);
+    background-color: rgb(47, 161, 117);
+}
+
+/* Editing the projects */
+.projects{
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.projects-header{
+    text-align: center;
+    margin-bottom: 2rem;
+    border-radius: 6px;
+    box-shadow: 0 2px rgba(0,0,0,0.1);
+    background-color: rgb(47, 161, 117);
+}
+
+/* Changing the projects to a grid view */
+.projects{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.projects article{
+    background-color: aquamarine;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projects article h3{
+    text-align: center;
+    margin-bottom: 2rem;
+    border-radius: 6px;
+    box-shadow: 0 2px rgba(0,0,0,0.1);
+    background-color: rgb(47, 161, 117);
+}
+
+/* Allows the user to hover over each project to enlarge */
+.projects article:hover{
+    transform: scale(1.1);
+}
+
+.projects img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.projects p{
+    text-align: center;
+}
+
+/* Section for Responsive Adjustments */
+@media (max-width: 600px){
+    header{
+        padding: 1rem;
+        margin: 1rem;
+    }
+
+    .projects{
+        padding: 1rem;
+        gap: 1rem;
+    }
+    
+    h1 { font-size: 1.5rem;}
+    h2 { font-size: 1.2rem;}
+    h3 { font-size: 1rem}
+}
